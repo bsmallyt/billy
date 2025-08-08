@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  /* Prevent user text selection on canvas */
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE10+/Edge */
+  user-select: none;
+}
+
+canvas {
+  display: block;       /* Remove inline spacing */
+  background-color: black;
+  margin: 0 auto;       /* Center horizontally */
+  border: 2px solid white;
+  max-width: 100%;      /* Responsive: won't overflow container */
+  height: auto;         /* Keep aspect ratio */
+  touch-action: none;   /* Disable touch scrolling on canvas */
+}
